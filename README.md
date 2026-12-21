@@ -61,7 +61,17 @@ MCA (Data Science and Informatics) student at **NIT Patna**. I enjoy building pr
 ---
 
 ## 💻 Projects
+### 🧠 KnowFlow — AI Knowledge Base & RAG Assistant
 
+**Tools:** Python, FastAPI, BM25, SQLite, Gemini API, HTML, CSS, JavaScript, Docker
+
+- Developed an AI-powered document Question Answering system using Retrieval-Augmented Generation (RAG).
+- Implemented document ingestion, overlapping text chunking, and BM25-based retrieval to identify relevant information from uploaded TXT and Markdown files.
+- Integrated Google Gemini through an OpenAI-compatible API for context-aware answer generation with source references.
+- Implemented SQLite persistence for document chunks and chat history, along with REST APIs using FastAPI.
+- Added a fallback mechanism that returns relevant source excerpts when LLM integration is unavailable.
+
+[View Repository →](https://github.com/abhisheksahu6652-coder/KnowFlow)
 ### 🎯 Real-Time Object Detection System (Jan 2024 – Jun 2024)
 
 **Tools:** Python, OpenCV, YOLOv3, YOLOv4, Streamlit, subprocess
